@@ -11,12 +11,18 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
+      # govulncheck@latest may need a newer Go than go.mod, so build it with stable
       - uses: actions/setup-go@v7
         with:
-          go-version-file: go.mod
+          go-version: stable
 
       - name: Install govulncheck
         run: go install golang.org/x/vuln/cmd/govulncheck@latest
+
+      # Scan with the project's Go version so stdlib findings match what we ship
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
 
       - name: Run govulncheck
         run: govulncheck ./...
