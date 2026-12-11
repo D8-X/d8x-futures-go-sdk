@@ -5,7 +5,7 @@ go 1.24.0
 require (
 	github.com/charmbracelet/bubbles v0.16.1
 	github.com/charmbracelet/bubbletea v0.24.2
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/ethereum/go-ethereum v1.17.5
 	github.com/forta-network/go-multicall v0.0.0-20230701154355-9467c4ddaa83
 	github.com/joho/godotenv v1.5.1
