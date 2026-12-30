@@ -6,7 +6,7 @@ require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/ethereum/go-ethereum v1.17.11
+	github.com/ethereum/go-ethereum v1.17.12
 	github.com/forta-network/go-multicall v0.0.0-20230701154355-9467c4ddaa83
 	github.com/joho/godotenv v1.5.1
 	github.com/miguelmota/go-solidity-sha3 v0.1.1
